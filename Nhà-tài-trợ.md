@@ -1,0 +1,1 @@
+Logo và thông tin nhà tài trợ
