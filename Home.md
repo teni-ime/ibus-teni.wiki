@@ -21,6 +21,7 @@ Engine Teni và bộ gõ tiếng Việt ibus-teni
 * Công bố bản thử nghiệm công khai
 * Fix bug bản thử nghiệm nếu có
 #### Dự tính
+* [Adding to Debian](https://www.debian.org/doc/manuals/distribute-deb/distribute-deb.html#adding-packages-to-debian) (tìm một DD giúp đỡ)
 * Viết thiết kế bộ gõ
   * Teni IME
   * IBus-Teni
