@@ -1,18 +1,17 @@
-Bạn gặp vấn đề, bạn phát hiện có lỗi, hãy thực hiện theo hướng dẫn bên dưới để nhận được trả lời sớm nhất.
+Bạn gặp vấn đề, bạn phát hiện có lỗi, bạn muốn góp ý, hãy thực hiện theo hướng dẫn bên dưới để nhận được trả lời sớm nhất.
 
-## 1. Là vấn đề hay chỉ là câu hỏi
+## 1. Là vấn đề, góp ý, hay chỉ là câu hỏi
 
 Nếu là **câu hỏi** hãy đến với trang FB https://www.facebook.com/teni.ime
 * Câu hỏi công khai, hãy đăng một bài viết
 * Câu hỏi riêng tư, hãy gửi tin nhắn
 * Bạn không dùng FB hoặc tin nhắn FB là không đủ, hãy gửi mail
 
-Bạn nghĩ đó là một **vấn đề** liên quan đến bộ gõ, hãy [report Issue](https://github.com/teni-ime/ibus-teni/issues).
-Vấn đề phải là
+Bạn nghĩ đó là một **vấn đề** hoặc bạn muốn **góp ý**, hãy [report Issue](https://github.com/teni-ime/ibus-teni/issues). Issue nên gắn 1 trong 2 label sau:
 * Bug (lỗi hoặc có thể là lỗi)
-* Enhancement (đề xuất cải tiến)
+* Enhancement (góp ý, đề xuất cải tiến)
 
-Trước khi tạo một issue, hãy tìm xem đã có ai report vấn đề đó chưa, nếu đã có rồi:
+Trước khi tạo một issue, hãy tìm xem đã có issue như vậy chưa, nếu đã có rồi:
 * Bạn muốn theo dõi issue đó, hãy bấm Subscribe
 
     <img src="https://github.com/teni-ime/ibus-teni/raw/resource/issue-subscribe.png" width="160">
