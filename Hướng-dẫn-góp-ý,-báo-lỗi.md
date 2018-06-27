@@ -25,7 +25,7 @@ Hãy suy nghĩ đến các tiêu chí sau khi viết issue:
 * Ngắn gọn
 * Rõ ràng
 * Giải thích các bước tái hiện lỗi
-* Ghi rõ phiên bản OS, phiên bản bộ gõ bạn đang sử dụng
+* Ghi rõ phiên bản OS, phiên bản bộ gõ và chương trình bạn đang sử dụng
 * Ảnh chụp màn hình sẽ cực kì có ích
 * Mỗi bug tạo 1 issue
 * Tách các ý thành các đoạn riêng biệt
