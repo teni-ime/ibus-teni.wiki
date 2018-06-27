@@ -11,6 +11,15 @@ Vấn đề thì phải là
 * Bug (lỗi hoặc có thể là lỗi)
 * Enhancement (đề xuất cải tiến)
 
+Trước khi tạo một issue, hãy tìm xem đã có ai report vấn đề đó chưa, nếu đã có rồi:
+* Bạn muốn theo dõi issue đó, hãy bấm Subscribe
+
+    <img src="https://github.com/teni-ime/ibus-teni/raw/resource/issue-subscribe.png" width="160">
+
+* Bạn có thêm chi tiết, hãy comment
+
+    <img src="https://github.com/teni-ime/ibus-teni/raw/resource/issue-comment.png" width="320">
+
 ## 2. Tạo một Issue
 Hãy suy nghĩ đến các tiêu chí sau khi viết issue:
 * Ngắn gọn
