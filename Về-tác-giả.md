@@ -6,4 +6,4 @@ Sinh năm 199x
 
 Đang sinh sống và làm việc tại Tokyo
 
-Chủ trương: thông tin cá nhân thuộc về cá nhân.
+Chủ trương: không public thông tin cá nhân.
