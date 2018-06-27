@@ -1,5 +1,5 @@
 ## [[Home]]
-## Nhà tài trợ
+## [[Nhà tài trợ]]
 ## Hướng dẫn
 ### [[Hướng dẫn cài đặt]]
 ### [[Hướng dẫn cấu hình]]
