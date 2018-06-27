@@ -30,3 +30,8 @@ Tranh cãi về 2 kiểu bỏ dấu này tốn bao nhiêu bài viết, bình lu�
 Liệt kê ra thì chỉ có 90 chữ là bỏ dấu thanh khác nhau thôi:
   + kiểu cũ: [vietnamese.std.dict](https://github.com/teni-ime/ibus-teni/blob/master/dict/vietnamese.std.dict)
   + kiểu mới: [vietnamese.new.dict](https://github.com/teni-ime/ibus-teni/blob/master/dict/vietnamese.new.dict)
+
+# Phát hành
+- Phiên bản thử nghiệm không công khai hoàn thành vào cuối tháng 5/2018
+- Phiên bản thử nghiệm công khai dự kiến phát hành vào đầu tháng 7/2018
+- Phiên bản chính thức dự kiến phát hành sau thử nghiệm công khai 2 tuần
