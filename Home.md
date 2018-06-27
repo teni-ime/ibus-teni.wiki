@@ -1,5 +1,7 @@
-# Teni IME
-Engine Teni và bộ gõ tiếng Việt ibus-teni
+# Teni IME & IBus Teni
+* _IBus Teni là bộ gõ tiếng Việt cho IBus sử dụng Teni IME._
+* _Teni IME là engine gõ dấu tiếng Việt._
+
 
 ### Tình trạng dự án:
 #### Đã xong
