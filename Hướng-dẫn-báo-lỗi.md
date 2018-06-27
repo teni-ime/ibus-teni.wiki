@@ -8,7 +8,7 @@ Nếu là **câu hỏi** hãy đến với trang FB https://www.facebook.com/ten
 * Bạn không dùng FB hoặc tin nhắn FB là không đủ, hãy gửi mail
 
 Bạn nghĩ đó là một **vấn đề** liên quan đến bộ gõ, hãy [report Issue](https://github.com/teni-ime/ibus-teni/issues).
-Vấn đề thì phải là
+Vấn đề phải là
 * Bug (lỗi hoặc có thể là lỗi)
 * Enhancement (đề xuất cải tiến)
 
