@@ -10,7 +10,7 @@ _**Theo dõi tiến độ dự án [tại đây](https://github.com/teni-ime/ibu
 * ### [[Hướng dẫn cài đặt]]
 * ### [[Hướng dẫn cấu hình]]
 * ### [[Hướng dẫn sử dụng]]
-* ### [[Hướng dẫn báo lỗi]]
+* ### [[Hướng dẫn góp ý, báo lỗi]]
 ## Thông tin thêm
 * ### [[Quá trình phát triển]]
 * ### [[Về tác giả]]
