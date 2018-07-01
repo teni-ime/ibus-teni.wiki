@@ -10,7 +10,7 @@ Thay đổi kiểu gõ, kiểu đánh dấu bằng menu, IBus Teni không có m�
 Dùng phím tắt mặc định của IBus (thường là ⊞Win+Space) để chuyển đổi giữa các IME, IBus-Teni không có phím tắt để chuyển chế độ gõ
 
 ### Pre-edit
-*[Xem giải thích pre-edit tại thefullsnack.com](https://thefullsnack.com/posts/go-tieng-viet-linux.html)*
+*<a href="https://thefullsnack.com/posts/go-tieng-viet-linux.html" target="_blank">Xem giải thích pre-edit tại thefullsnack.com</a>*
 
 IBus-Teni dùng pre-edit để xử lý phím gõ, mặc định sẽ có gạch chân chữ khi đang gõ (có một số chương trình sẽ không hiện đường gạch chân). Liên quan đến pre-edit thì IBus Teni sẽ xử lý như sau:
 * Pre-edit bắt đầu khi nhấn một phím a-z
