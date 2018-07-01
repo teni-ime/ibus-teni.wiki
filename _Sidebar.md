@@ -1,5 +1,6 @@
 ## [[Home]]
 ## [[Nhà tài trợ]]
+## [[Tính năng bộ gõ]]
 ## Hướng dẫn
 * ### [[Hướng dẫn cài đặt]]
 * ### [[Hướng dẫn cấu hình]]
