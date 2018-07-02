@@ -3,7 +3,7 @@ Hướng dẫn sử dụng
 ### Menu
 Thay đổi kiểu gõ, kiểu đánh dấu bằng menu, IBus Teni không có màn hình cài đặt.
 
-<img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/ubuntu-18-menu.png" width="150"/>
+   <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/ubuntu-18-menu.png" width="150"/>
 
 
 ### Phím tắt
