@@ -20,3 +20,7 @@ Ubuntu
 * Gõ "viet", chọn **Vietnamese**, chọn **Vietnamese(Teni)**, bấm **Add**
 
   <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/ubuntu-18-add-an-input-source-vietnamese-teni.png" width="600"/>
+
+
+Các distro khác
+---------------
