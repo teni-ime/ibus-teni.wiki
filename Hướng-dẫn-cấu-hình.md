@@ -1,5 +1,22 @@
 Hướng dẫn cấu hình
+==================
 
 Ubuntu
+------------------
+#### 1. Keyboard input method system: IBus
+*Từ start menu, gõ "lang" để tìm và mở **Language support***
 
-Linux khác
+<img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/ubuntu-18-language-support.png" width="400"/>
+
+#### 2. Add an input source: Vietnamese(Teni)
+* Từ start menu, gõ "set" để tìm và mở **Settings***
+* Tại danh sách bên trái, bấm vào **Region & Language**
+* Bấm nút **[+]** bên dưới **Input sources**
+
+  <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/ubuntu-18-region-language.png" width="600"/>
+
+  <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/ubuntu-18-add-an-input-source.png" width="600"/>
+
+* Gõ "viet", chọn **Vietnamese**, chọn **Vietnamese(Teni)**, bấm **Add**
+
+  <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/ubuntu-18-add-an-input-source-vietnamese-teni.png" width="600"/>
