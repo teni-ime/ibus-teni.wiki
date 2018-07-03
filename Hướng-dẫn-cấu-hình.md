@@ -1,7 +1,7 @@
 Hướng dẫn cấu hình
 ==================
-* [Ubuntu 17,18](https://github.com/teni-ime/ibus-teni/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%E1%BA%A5u-h%C3%ACnh/_edit#ubuntu-17-18)
-* [Ubuntu 16](https://github.com/teni-ime/ibus-teni/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-c%E1%BA%A5u-h%C3%ACnh/_edit#ubuntu-16)
+* [Ubuntu 17,18](#ubuntu-17-18)
+* [Ubuntu 16](#ubuntu-16)
 
 Ubuntu 17, 18
 ------------------
