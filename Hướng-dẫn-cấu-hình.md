@@ -2,6 +2,7 @@ Hướng dẫn cấu hình
 ==================
 * [Ubuntu 17,18](#ubuntu-17-18)
 * [Ubuntu 16](#ubuntu-16)
+* [Các distro khác](#c%C3%A1c-distro-kh%C3%A1c)
 
 Ubuntu 17, 18
 ------------------
@@ -39,3 +40,14 @@ Ubuntu 16
 
 Các distro khác
 ---------------
+#### 1. Input method: IBus
+Thường có trong **Language setting**, có thể tìm thấy khi gõ "lang" tại start menu.
+#### 2. IBus preferences: Add Vietnamese Teni
+* Gõ "ibus" tại start menu để tìm **IBus preferences**
+* Chọn tab **Input method**, bấm nút **Add**
+
+  <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/other-ibus-preferences.png" width="500"/>
+
+* Bấm vào nút more (3 ô vuông) và gõ "viet", chọn **Vietnamese**, chọn **Teni**, bấm **Add**
+
+  <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/other-ibus-preferences-add.png" width="500"/>
