@@ -1,8 +1,8 @@
 Mục lục
 -------
-* [Tải package và cài đặt]()
-* [Thêm repository và cài đặt]()
-* [Tải mã nguồn, build và install](#cài-đặt-từ-mã-nguồn)
+* [Tải package và cài đặt](#tải-package-và-cài-đặt)
+* [Thêm repository và cài đặt](#thêm-repository-và-cài-đặt)
+* [Tải mã nguồn, build và install](#tải-mã-nguồn-build-và-install)
 
 Tải package và cài đặt
 ----------------------
