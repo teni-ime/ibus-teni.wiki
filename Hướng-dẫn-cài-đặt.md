@@ -6,10 +6,15 @@ Mục lục
 
 Tải package và cài đặt
 ----------------------
-
+1. Tải package tại trang [release](https://github.com/teni-ime/ibus-teni/releases)
+2. Cài đặt bằng cách double click vào file, nếu file không được mở bằng trình cài đặt thì chạy command tại thư mục chứa file
+ * Ubuntu/Kali/.../Debian: `sudo dpkg -i ibus-teni-<version>.deb`
+ * CentOS/Fedora/.../RedHat: `rpm -i ibus-teni-<version>.rpm`
+ * Manjaro/.../Arch: `sudo pacman -U ibus-teni-<version>.tar.gz`
 
 Thêm repository và cài đặt
 -------------------------
+(Cập nhật khi release bản chính thức)
 
 
 Tải mã nguồn, build và install
