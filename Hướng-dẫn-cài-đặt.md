@@ -11,6 +11,9 @@ Tải package và cài đặt
  * Ubuntu/Kali/.../Debian: `sudo dpkg -i ibus-teni-<version>.deb`
  * CentOS/Fedora/.../RedHat: `rpm -i ibus-teni-<version>.rpm`
  * Manjaro/.../Arch: `sudo pacman -U ibus-teni-<version>.tar.gz`
+3. Restart IBus bằng command: `ibus restart`
+
+*Sau khi cài đặt xong thì cần cấu hình Input method và IBus: [[Hướng dẫn cấu hình]]*
 
 Thêm repository và cài đặt
 -------------------------
