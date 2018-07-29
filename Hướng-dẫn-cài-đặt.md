@@ -17,8 +17,13 @@ Tải package và cài đặt
 
 Thêm repository và cài đặt
 -------------------------
-(Cập nhật khi release bản chính thức)
+IBus-teni sử dụng openSUSE Build Service để build, [tại đây](https://build.opensuse.org/package/show/home:vietnamese/ibus-teni) bạn có thể tự kiểm tra source code và kết quả build.
 
+Hướng dẫn add repository và cài đặt bằng command cho từng OS được tạo ra bởi openSUSE Build Service [tại đây](https://software.opensuse.org/download.html?project=home:vietnamese&package=ibus-teni).
+
+Bên dưới là các OS có package được build sẵn.
+
+  <a href="https://software.opensuse.org/download.html?project=home:vietnamese&package=ibus-teni"><img width="600px" src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/software.opensuse.org.ibus-teni.png" /></a>
 
 Tải mã nguồn, build và install
 ------------------------------
