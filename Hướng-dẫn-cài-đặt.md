@@ -41,7 +41,7 @@ Tải mã nguồn, build và install
  ```sh
   sudo make install
  ```
-4. Gỡ bỏ:
+* Gỡ bỏ:
  ```sh
   sudo make uninstall
  ```
