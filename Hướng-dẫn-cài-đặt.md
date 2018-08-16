@@ -41,6 +41,10 @@ Tải mã nguồn, build và install
  ```sh
   sudo make install
  ```
+4. Restart IBus:
+ ```sh
+  ibus restart
+ ```
 * Gỡ bỏ:
  ```sh
   sudo make uninstall
