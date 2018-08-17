@@ -2,8 +2,6 @@
 * _IBus Teni là bộ gõ tiếng Việt cho IBus sử dụng Teni IME._
 * _Teni IME là engine gõ dấu tiếng Việt, hiện tại Teni IME đang đặt [trong IBus Teni](https://github.com/teni-ime/ibus-teni/tree/master/src/teni)._
 
-_**Theo dõi tiến độ dự án [tại đây](https://github.com/teni-ime/ibus-teni/projects/1)**_
-
 ### Sơ lược tính năng
 * Chỉ bảng mã Unicode
 * 3 kiểu gõ: 
