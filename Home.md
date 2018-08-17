@@ -6,9 +6,10 @@ _**Theo dõi tiến độ dự án [tại đây](https://github.com/teni-ime/ibu
 
 ### Sơ lược tính năng
 * Chỉ bảng mã Unicode
-* 2 kiểu gõ: 
-  * **Kiểu gõ Teni**
+* 3 kiểu gõ: 
+  * **Kiểu gõ Teni** (Telex + Vni, không cho phép gõ nhanh ư, ơ bằng w, [, ])
   * **Kiểu gõ Vni**
+  * **Kiểu gõ Telex** (cho phép gõ nhanh ư, ơ bằng w, [, ])
 * 2 kiểu đánh dấu thanh:
   * **Dấu thanh chuẩn**
   * **Dấu thanh kiểu mới**
