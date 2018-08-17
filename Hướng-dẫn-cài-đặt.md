@@ -23,7 +23,14 @@ Hướng dẫn add repository và cài đặt bằng command cho từng OS đư�
 
 Bên dưới là các OS có package được build sẵn.
 
-  <a href="https://software.opensuse.org/download.html?project=home:vietnamese&package=ibus-teni"><img width="600px" src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/software.opensuse.org.ibus-teni.png" /></a>
+  <a href="https://software.opensuse.org/download.html?project=home:vietnamese&package=ibus-teni"><img width="400px" src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/software.opensuse.org.ibus-teni.png" /></a>
+
+**Nếu dùng Ubuntu bạn có thể cài đặt từ PPA:**
+```sh
+sudo add-apt-repository ppa:teni-ime/ibus-teni
+sudo apt-get update
+sudo apt-get install ibus-teni
+```
 
 Tải mã nguồn, build và install
 ------------------------------
