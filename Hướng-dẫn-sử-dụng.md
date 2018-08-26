@@ -24,4 +24,4 @@ IBus-Teni dùng pre-edit để xử lý phím gõ, mặc định sẽ có gạch
     * **Chữ đang gõ bị mất**
     * **Chữ đang gõ được commit vào vị trí mới con trỏ**
     * **Chữ đang gõ được commit vào vị trí cũ**
-  * **Vì vậy đừng quên commit: khi gõ chỉ một chữ, hoặc chữ cuối câu, hoặc sửa chữ giữa câu: nhấn Ctrl hoặc phím mũi tên (↑→↓←) để commit.**
+  * **Vì vậy đừng quên commit: khi gõ chỉ một chữ, hoặc chữ cuối câu, hoặc sửa chữ giữa câu: nhấn phím *Ctrl* để commit.**
