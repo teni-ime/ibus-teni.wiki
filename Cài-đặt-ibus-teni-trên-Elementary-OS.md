@@ -29,5 +29,8 @@ ibus-setup
 ```
 ibus engine teni
 ```
-
+* Start ibus service
+```
+ibus-daemon -drx
+```
 
