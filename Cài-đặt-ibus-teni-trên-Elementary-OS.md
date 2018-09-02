@@ -10,3 +10,18 @@ sudo apt-get update
 sudo apt-get install ibus-teni
 ```
 
+3. Deactive Gnome keyboard plugin
+```
+gsettings set org.gnome.settings-daemon.plugins.keyboard active false
+```
+
+4. Config IM to ibus
+```
+im-config
+```
+
+5. Add ibus input engine
+```
+ibus-setup
+```
+
