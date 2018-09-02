@@ -1,3 +1,5 @@
+Phiên bản Elementary OS hiện tại không hoạt động tốt với IBus, icon ibus không hiện trên system tray.
+
 1. Enable PPA in elementary OS Loki
 ```
 sudo apt install software-properties-common
