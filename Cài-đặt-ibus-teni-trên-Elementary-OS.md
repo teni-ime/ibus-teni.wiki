@@ -25,3 +25,9 @@ im-config
 ibus-setup
 ```
 
+6. Enable teni engine
+```
+ibus engine teni
+```
+
+
