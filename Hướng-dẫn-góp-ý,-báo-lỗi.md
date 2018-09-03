@@ -22,6 +22,7 @@ Trước khi tạo một issue, hãy tìm xem đã có issue như vậy chưa, n
 
 ## 2. Tạo một Issue
 Hãy suy nghĩ đến các tiêu chí sau khi viết issue:
+* Lịch sự
 * Ngắn gọn
 * Rõ ràng
 * Giải thích các bước tái hiện lỗi
