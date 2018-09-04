@@ -11,7 +11,8 @@ Dùng phím tắt mặc định của IBus (thường là ⊞Win+Space) để ch
 ### Pre-edit
 *<a href="https://thefullsnack.com/posts/go-tieng-viet-linux.html" target="_blank">Xem giải thích pre-edit tại thefullsnack.com</a>*
 
-IBus-Teni dùng pre-edit để xử lý phím gõ, mặc định sẽ có gạch chân chữ khi đang gõ (có một số chương trình sẽ không hiện đường gạch chân). Liên quan đến pre-edit thì IBus Teni sẽ xử lý như sau:
+IBus-Teni dùng pre-edit để xử lý phím gõ, IBus-Teni không bật gạch chân chữ, tuy nhiên hầu hết chương trình không hỗ trợ mode này nên vẫn còn hiện đường gạch chân.
+Liên quan đến pre-edit thì IBus Teni sẽ xử lý như sau:
 * Pre-edit bắt đầu khi nhấn một phím a-z (thêm [] ở kiểu gõ Telex)
 * Pre-edit kết thúc khi nhấn một phím ngoài a-z và ngoài 0-9 (và khác [] ở kiểu gõ Telex)
 * Một chuỗi có dấu nhưng không có trong từ điển tiếng Việt sẽ được trả lại các kí tự đã gõ
