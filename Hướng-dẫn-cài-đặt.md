@@ -44,7 +44,7 @@ Tải mã nguồn, build và install
   #hoặc
   sudo yum install make go libX11-devel -y
  ```
-2. Clone hoặc tải mã nguồn
+2. Clone hoặc [tải mã nguồn](https://github.com/teni-ime/ibus-teni/archive/master.zip)
 3. Build và install
  ```sh
   sudo make install
