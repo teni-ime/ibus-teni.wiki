@@ -36,12 +36,13 @@ Tải mã nguồn, build và install
 ------------------------------
 
 1. Cài đặt package cần thiết
-* **go** (Centos, Fedora, openSuse,...) hoặc **golang** (Ubuntu, Debian, ArchLinux,...) để build
+* **go** (Centos, Fedora, openSuse,...) hoặc **golang** (Ubuntu, Debian, ArchLinux,...) để compile
+* **libX11-devel** hoặc **libx11-dev** cần cho chức năng "loại trừ ứng dụng"
 * **make** để chạy Makefile
  ```sh
-  sudo apt install make golang -y
+  sudo apt install make golang libx11-dev -y
   #hoặc
-  sudo yum install make go -y
+  sudo yum install make go libX11-devel -y
  ```
 2. Clone hoặc tải mã nguồn
 3. Build và install
