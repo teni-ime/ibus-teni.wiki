@@ -64,8 +64,8 @@ Cho phép đọc event chuột
 Việc click chuột khi đang gõ khiến cho chữ đang được gõ sẽ bị nhảy đến vị trí mới của con trỏ. ibus-teni có thể xử lý event click chuột bằng cách đọc trực tiếp từ */dev/input/mice*, khi click chuột sẽ reset pre-edit và có thể bắt đầu gõ tại vị trí mới bình thường.
 
 Tuy nhiên */dev/input/mice* là file của hệ điều hành và người dùng không có quyền đọc nội dung từ file này.
-Do đó để cho phép ibus-teni xử lý event click chuột cần cấp quyền đọc cho file trên bằng command bên dưới.
+Do đó để cho phép ibus-teni xử lý event click chuột cần add user hiện tại vào group input.
 ```sh
-sudo chmod +r /dev/input/mice
+sudo usermod -a -G input $USER
 ```
 
