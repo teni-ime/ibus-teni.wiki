@@ -7,11 +7,13 @@
 * 3 kiểu gõ: 
   * **Kiểu gõ Teni** (Telex + Vni, không cho phép gõ nhanh ư, ơ bằng w, [, ])
   * **Kiểu gõ Vni**
-  * **Kiểu gõ Telex** (cho phép gõ nhanh ư, ơ bằng w, [, ])
+  * **Kiểu gõ Telex** (cho phép gõ nhanh ư bằng w)
+  * **Kiểu gõ [Telex]** (cho phép gõ nhanh ư, ơ bằng w, [, ])
 * 2 kiểu đánh dấu thanh:
   * **Dấu thanh chuẩn**
   * **Dấu thanh kiểu mới**
 * Gõ dấu tự do, đánh dấu thanh bằng từ điển
+* Cho phép loại trừ ứng dụng không dùng bộ gõ
 
 # Mục lục
 ## [[Nhà tài trợ]]
