@@ -51,3 +51,12 @@ Thường có trong **Language setting**, có thể tìm thấy khi gõ "lang" t
 * Bấm vào nút more (3 ô vuông) và gõ "viet", chọn **Vietnamese**, chọn **Teni**, bấm **Add**
 
   <img src="https://raw.githubusercontent.com/teni-ime/ibus-teni/resource/other-ibus-preferences-add.png" width="500"/>
+
+
+* Một số distro khác cần phải chỉ định input method bằng biến môi trường, hãy thêm 3 dòng sau vào cuối file ~/.bashrc
+(mở file này bằng cách chạy lệnh `gedit ~/.bashrc`)
+```
+export GTK_IM_MODULE="ibus"
+export QT_IM_MODULE="ibus"
+export XMODIFIERS="@im=ibus"
+```
